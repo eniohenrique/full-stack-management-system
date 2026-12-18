@@ -4,6 +4,29 @@ Sistema demonstrativo de gestão de chamados: painel responsivo, API REST, banco
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) [![CI](https://github.com/eniohenrique/full-stack-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/eniohenrique/full-stack-management-system/actions/workflows/ci.yml)
 
+
+## Demonstração online | Live demo
+
+[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=desk) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+
+A demo permite criar, filtrar, alterar status e excluir chamados de exemplo, com indicadores e dois perfis. Os dados ficam em memória e a troca de perfil simula permissões; não é autenticação real. A API FastAPI, autenticação e SQLite do projeto original são executados localmente.
+
+![Screenshot real da demonstração web](docs/demo.jpg)
+
+### Arquitetura da versão web
+
+```mermaid
+flowchart LR
+ A[Interface Service Desk] --> B{Perfil de demonstração}
+ B -->|Administrador| C[CRUD de chamados]
+ B -->|Visualizador| D[Somente leitura]
+ C --> E[Estado em memória]
+ D --> E
+ E --> F[Dashboard e filtros]
+```
+
+A arquitetura original do laboratório está documentada abaixo.
+
 ## Funcionalidades
 - Login e logout; sessão de uma hora, token aleatório armazenado com hash.
 - Senhas protegidas com PBKDF2, salt independente e comparação constante.
