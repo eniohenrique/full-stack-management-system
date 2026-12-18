@@ -7,7 +7,7 @@ Sistema demonstrativo de gestão de chamados: painel responsivo, API REST, banco
 
 ## Demonstração online | Live demo
 
-[**Acessar demonstração interativa**](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site/demo.html?project=desk) · [Portfólio profissional](https://enio-henrique-portfolio.enio-henrique12.chatgpt.site)
+[**Acessar demonstração interativa**](https://eniohenrique.github.io/demo.html?project=desk) · [Portfólio profissional](https://eniohenrique.github.io)
 
 A demo permite criar, filtrar, alterar status e excluir chamados de exemplo, com indicadores e dois perfis. Os dados ficam em memória e a troca de perfil simula permissões; não é autenticação real. A API FastAPI, autenticação e SQLite do projeto original são executados localmente.
 
